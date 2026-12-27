@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D649E2F0-0249-4756-BC7B-F8F615F8B4D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopApi", "src\ShopApi\ShopApi.csproj", "{B6930D3F-1E3B-455D-8E8E-C6946746CDB1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6930D3F-1E3B-455D-8E8E-C6946746CDB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6930D3F-1E3B-455D-8E8E-C6946746CDB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6930D3F-1E3B-455D-8E8E-C6946746CDB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6930D3F-1E3B-455D-8E8E-C6946746CDB1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B6930D3F-1E3B-455D-8E8E-C6946746CDB1} = {D649E2F0-0249-4756-BC7B-F8F615F8B4D1}
+	EndGlobalSection
+EndGlobal

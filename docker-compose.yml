@@ -1,0 +1,13 @@
+# SQL Server для локальної розробки: docker compose up -d
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "${SA_PASSWORD:?Задайте змінну SA_PASSWORD (мінімум 8 символів, великі й малі літери, цифри)}"
+    ports:
+      - "1433:1433"
+    volumes:
+      - shop-data:/var/opt/mssql
+volumes:
+  shop-data:
